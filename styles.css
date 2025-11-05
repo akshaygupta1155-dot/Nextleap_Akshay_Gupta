@@ -1,0 +1,53 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+.container {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(180deg, #f7f7f9, #ececf3);
+}
+.card {
+  width: 100%;
+  max-width: 400px;
+  padding: 24px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+.card h1 { margin: 0 0 8px; }
+.card p { margin: 0 0 16px; color: #555; }
+
+.btn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn:disabled { opacity: .6; cursor: not-allowed; }
+.btn-google:hover { background: #f7f7f7; }
+.btn-secondary { background: #f3f4f6; }
+
+.hidden { display: none; }
+
+#userPanel { margin-top: 16px; display: grid; grid-template-columns: 48px 1fr auto; gap: 12px; align-items: center; }
+.avatar { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+.name { font-weight: 700; }
+.email { color: #666; font-size: 14px; }
+
+.message { margin-top: 12px; font-size: 14px; }
+.message.error { color: #b42318; }
+.message.success { color: #027a48; }
+
+

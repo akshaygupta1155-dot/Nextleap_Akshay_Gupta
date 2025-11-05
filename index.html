@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login - Google Authentication</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Welcome</h1>
+        <p>Sign in to continue</p>
+
+        <button id="googleSignIn" class="btn btn-google">
+          <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google" />
+          Continue with Google
+        </button>
+
+        <div id="userPanel" class="hidden">
+          <img id="userPhoto" class="avatar" alt="User avatar" />
+          <div class="user-info">
+            <div id="userName" class="name"></div>
+            <div id="userEmail" class="email"></div>
+          </div>
+          <button id="signOut" class="btn btn-secondary">Sign out</button>
+        </div>
+
+        <div id="message" class="message"></div>
+      </section>
+    </main>
+
+    <script type="module" src="firebase-config.js"></script>
+    <script type="module" src="auth.js"></script>
+  </body>
+  </html>
+
+
